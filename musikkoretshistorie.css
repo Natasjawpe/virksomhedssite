@@ -24,7 +24,7 @@ html {
 @media (min-width: 769px) {
   html {
     --font-p: 1.25rem;
-    --font-h3: 1.75rem;
+    --font-h3: 1.5rem;
     --font-h2: 2.5rem;
     --font-h1: 3.125rem;
     --font-footer: 0.94rem;
@@ -74,8 +74,6 @@ h1,
 h2 {
   color: var(--color-purple);
 }
-
-/* EGEN CSS */
 
 /* FOOTER */
 .site-footer {
@@ -148,3 +146,5 @@ h2 {
   justify-content: space-between;
   align-items: center;
 }
+
+/* EGEN CSS */
