@@ -84,6 +84,8 @@ h2 {
   display: block;
 }
 
+
+/* FOOTER */
 .site-footer {
   background-color: var(--color-purple);
   padding: var(--space-2) 5% var(--space-1);
@@ -143,11 +145,6 @@ h2 {
   width: 16px;
 }
 
-/* gør ikoner og logo hvide i footeren */
-.kontakt img,
-.footer-logo {
-  filter: brightness(0) invert(1);
-}
 
 .footer-logo {
   display: block;
