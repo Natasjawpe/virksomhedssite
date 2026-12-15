@@ -167,8 +167,9 @@ nav {
   font-weight: 400;
 }
 
-.nav-menu a:hover {
+.nav-menu a.aktiv {
   text-decoration: underline;
+  text-underline-offset: 6px;
 }
 
 /* LUKKEKNAP */
