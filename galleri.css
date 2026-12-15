@@ -24,7 +24,7 @@ html {
 @media (min-width: 769px) {
   html {
     --font-p: 1.25rem;
-    --font-h3: 1.75rem;
+    --font-h3: 1.5rem;
     --font-h2: 2.5rem;
     --font-h1: 3.125rem;
     --font-footer: 0.94rem;
@@ -75,6 +75,23 @@ h2 {
   color: var(--color-purple);
 }
 
+/* Hero-billede*/
+.herobillede {
+  width: 100%;
+  display: block;
+}
+
+.hero {
+  margin-left: calc(50% - 50vw); /* går ut till vänster kant */
+  margin-right: calc(50% - 50vw); /* går ut till höger kant */
+}
+
+.hero img {
+  width: 100%;
+  height: auto; /* höjd på mobil */
+  display: block;
+}
+
 /* HEADER */
 header {
   display: flex;
@@ -108,6 +125,8 @@ header {
   width: 100%;
   height: 2px;
   background-color: var(--color-purple);
+  transition: all 0.3s ease;
+  cursor: pointer;
 }
 
 /* BURGERMENU */
@@ -136,18 +155,23 @@ nav {
 }
 /* Links i menuen */
 .nav-menu a {
+  display: block;
   text-decoration: none;
   color: var(--color-purple);
   font-family: "Ancizar Serif", serif;
   font-size: var(--font-p);
 }
 
+.nav-menu a:hover {
+  text-decoration: underline;
+}
+
 /* LUKKEKNAP */
 .close-menu {
   display: none;
   position: absolute;
-  top: 15px;
-  right: 15px;
+  top: 20px;
+  right: 5px;
   background: none;
   border: none;
   color: var(--color-purple);
@@ -158,10 +182,6 @@ nav {
 /* Viser krydset når menuen åbnes */
 nav:has(.nav-menu.active) .close-menu {
   display: block;
-}
-/* Giver plads til krydset over menupunkterne */
-.nav-menu.active {
-  padding-top: 4rem;
 }
 
 /* FOOTER */
@@ -229,6 +249,37 @@ nav:has(.nav-menu.active) .close-menu {
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+
+/* DESKTOP */
+/* Hero */
+@media (min-width: 769px) {
+  .hero img {
+    height: 65vh; /* lite högre på desktop */
+  }
+  /* Nav */
+  /* Navigation på desktop */
+  .menu-button,
+  .close-menu {
+    display: none;
+  }
+  .nav-menu {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    width: auto;
+    box-shadow: none;
+    gap: 2rem;
+    padding: 0;
+  }
+
+  .nav-menu a {
+    font-size: 1rem;
+  }
+
+  .nav-menu li:first-child {
+    display: none;
+  }
 }
 
 /* EGEN CSS */
