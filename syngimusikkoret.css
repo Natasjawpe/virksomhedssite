@@ -79,26 +79,112 @@ h2 {
 .herobillede {
   width: 100%;
   display: block;
-
 }
 
-/* EGEN CSS */
-
 .hero {
-  margin-left: calc(50% - 50vw);   /* går ut till vänster kant */
-  margin-right: calc(50% - 50vw);  /* går ut till höger kant */
+  margin-left: calc(50% - 50vw); /* går ut till vänster kant */
+  margin-right: calc(50% - 50vw); /* går ut till höger kant */
 }
 
 .hero img {
   width: 100%;
-  height: auto;                /* höjd på mobil */
+  height: auto; /* höjd på mobil */
   display: block;
 }
 
 @media (min-width: 769px) {
   .hero img {
-    height: 60vh;              /* lite högre på desktop */
+    height: 60vh; /* lite högre på desktop */
   }
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-1) 9%;
+  background-color: white;
+  min-height: 60px;
+}
+
+.logo img {
+  width: 65px;
+  height: auto;
+  display: block;
+}
+
+.menu-button {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 35px;
+  height: 18px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--color-purple);
+}
+
+.menu-button span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-purple);
+}
+
+/* BURGERMENU */
+nav {
+  position: relative;
+}
+/* Selve menuen */
+.nav-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 280px;
+  background-color: white;
+  padding: 1.5rem;
+  margin: 0;
+  list-style: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+}
+/* Når menuen åbnes */
+.nav-menu.active {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+/* Links i menuen */
+.nav-menu a {
+  text-decoration: none;
+  color: var(--color-purple);
+  font-family: "Ancizar Serif", serif;
+  font-size: var(--font-p);
+}
+
+/* LUKKEKNAP */
+.close-menu {
+  display: none;
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: var(--color-purple);
+  font-size: 35px;
+  cursor: pointer;
+  z-index: 101;
+}
+/* Viser krydset når menuen åbnes */
+nav:has(.nav-menu.active) .close-menu {
+  display: block;
+}
+/* Giver plads til krydset over menupunkterne */
+.nav-menu.active {
+  padding-top: 4rem;
 }
 
 /* FOOTER */
@@ -172,3 +258,4 @@ h2 {
   justify-content: space-between;
   align-items: center;
 }
+/* EGEN CSS */

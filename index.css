@@ -90,8 +90,6 @@ h2 {
   }
 }
 
-/* EGEN CSS */
-
 /* HEADER */
 header {
   display: flex;
@@ -127,59 +125,58 @@ header {
   background-color: var(--color-purple);
 }
 
-/* INTRODUKTION */
-.intro {
-  padding-top: var(--space-2);
-  padding-bottom: var(--space-2);
+/* BURGERMENU */
+nav {
+  position: relative;
 }
-
-.intro h1 {
-  margin-bottom: var(--space-05);
+/* Selve menuen */
+.nav-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 280px;
+  background-color: white;
+  padding: 1.5rem;
+  margin: 0;
+  list-style: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  z-index: 100;
 }
-
-.intro p {
-  margin-bottom: var(--space-2);
+/* Når menuen åbnes */
+.nav-menu.active {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
 }
-
-/* KNAP */
-.button {
-  display: inline-block;
-  background-color: var(--color-purple);
-  color: white;
+/* Links i menuen */
+.nav-menu a {
   text-decoration: none;
-  padding: 0.65rem 1.5rem;
-  border-radius: 30px;
+  color: var(--color-purple);
+  font-family: "Ancizar Serif", serif;
+  font-size: var(--font-p);
 }
 
-.button:hover {
-  background-color: var(--color-hover);
+/* LUKKEKNAP */
+.close-menu {
+  display: none;
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: var(--color-purple);
+  font-size: 35px;
+  cursor: pointer;
+  z-index: 101;
 }
-
-/* TEKSTSEKTIONER */
-
-.koncerter,
-.medlemmer,
-.venner,
-.bestyrelse {
-  margin-bottom: var(--space-3);
+/* Viser krydset når menuen åbnes */
+nav:has(.nav-menu.active) .close-menu {
+  display: block;
 }
-
-.koncerter h2,
-.medlemmer h2,
-.venner h2,
-.bestyrelse h2 {
-  margin-bottom: var(--space-05);
-}
-
-.koncerter p,
-.medlemmer p,
-.venner p,
-.bestyrelse p {
-  margin-bottom: var(--space-1);
-}
-
-.bestyrelse ul {
-  padding-left: 1.2rem;
+/* Giver plads til krydset over menupunkterne */
+.nav-menu.active {
+  padding-top: 4rem;
 }
 
 /* FOOTER */
@@ -249,56 +246,58 @@ header {
   align-items: center;
 }
 
-/* BURGERMENU */
-nav {
-  position: relative;
-}
-/* Selve menuen */
-.nav-menu {
-  display: none;
-  position: absolute;
-  top: 100%;
-  right: 0;
-  width: 280px;
-  background-color: white;
-  padding: 1.5rem;
-  margin: 0;
-  list-style: none;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-  z-index: 100;
-}
-/* Når menuen åbnes */
-.nav-menu.active {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-}
-/* Links i menuen */
-.nav-menu a {
-  text-decoration: none;
-  color: var(--color-purple);
-  font-family: "Ancizar Serif", serif;
-  font-size: var(--font-p);
+/* EGEN CSS */
+/* INTRODUKTION */
+.intro {
+  padding-top: var(--space-2);
+  padding-bottom: var(--space-2);
 }
 
-/* LUKKEKNAP */
-.close-menu {
-  display: none;
-  position: absolute;
-  top: 15px;
-  right: 15px;
-  background: none;
-  border: none;
-  color: var(--color-purple);
-  font-size: 35px;
-  cursor: pointer;
-  z-index: 101;
+.intro h1 {
+  margin-bottom: var(--space-05);
 }
-/* Viser krydset når menuen åbnes */
-nav:has(.nav-menu.active) .close-menu {
-  display: block;
+
+.intro p {
+  margin-bottom: var(--space-2);
 }
-/* Giver plads til krydset over menupunkterne */
-.nav-menu.active {
-  padding-top: 4rem;
+
+/* KNAP */
+.button {
+  display: inline-block;
+  background-color: var(--color-purple);
+  color: white;
+  text-decoration: none;
+  padding: 0.65rem 1.5rem;
+  border-radius: 30px;
+}
+
+.button:hover {
+  background-color: var(--color-hover);
+}
+
+/* TEKSTSEKTIONER */
+
+.koncerter,
+.medlemmer,
+.venner,
+.bestyrelse {
+  margin-bottom: var(--space-3);
+}
+
+.koncerter h2,
+.medlemmer h2,
+.venner h2,
+.bestyrelse h2 {
+  margin-bottom: var(--space-05);
+}
+
+.koncerter p,
+.medlemmer p,
+.venner p,
+.bestyrelse p {
+  margin-bottom: var(--space-1);
+}
+
+.bestyrelse ul {
+  padding-left: 1.2rem;
 }
