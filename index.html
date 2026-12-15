@@ -7,10 +7,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:wght@300;600&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:wght@300;600&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="index.css" />
   </head>
 
@@ -24,11 +21,26 @@
       </div>
 
       <nav>
-        <button class="menu-button" aria-label="Åbn menu">
+        <!-- Burgerknappen -->
+        <button class="menu-button" aria-label="Åbn menu" aria-expanded="false">
           <span></span>
           <span></span>
           <span></span>
         </button>
+
+        <!-- Luk menuen -->
+        <button class="close-menu" aria-label="Luk menu">×</button>
+
+        <!-- Selve menuens indhold -->
+        <ul class="nav-menu">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="syngimusikkoret.html">Syng i Musikkoret København</a></li>
+          <li><a href="kommendekoncerter.html">Kommende koncerter</a></li>
+          <li><a href="senestekoncerter.html">Seneste koncerter</a></li>
+          <li><a href="musikkoretshistorie.html">Musikkorets historie</a></li>
+          <li><a href="koncerterogrejser.html">Koncerter og rejser</a></li>
+          <li><a href="galleri.html">Galleri</a></li>
+        </ul>
       </nav>
     </header>
 
@@ -36,21 +48,14 @@
     <main>
       <!--HERO-->
       <section class="hero">
-        <img
-          src="billeder.forside/forside-hero.jpg"
-          alt="Musikkoret København synger i kirken"
-        />
+        <img src="billeder.forside/forside-hero.jpg" alt="Musikkoret København synger i kirken" />
       </section>
 
       <!--INTRODUKTION-->
       <section class="intro">
         <h1>Musikkoret København</h1>
 
-        <p>
-          Musikkoret København er et flerstemmigt kor med blandet repertoire,
-          herunder kirkemusik og danske sange. Korets dirigent er Ole Reuss
-          Schmidt, som står for den musikalske ledelse.
-        </p>
+        <p>Musikkoret København er et flerstemmigt kor med blandet repertoire, herunder kirkemusik og danske sange. Korets dirigent er Ole Reuss Schmidt, som står for den musikalske ledelse.</p>
 
         <a href="kommendekoncerter.html" class="button"> Kommende koncerter </a>
       </section>
@@ -60,8 +65,7 @@
         <h2>koncerter</h2>
 
         <p>
-          Musikkoret København afholder koncerter i hovedstadsområdet og på
-          årlige koncertrejser i Danmark eller i udlandet. Læs mere her om:
+          Musikkoret København afholder koncerter i hovedstadsområdet og på årlige koncertrejser i Danmark eller i udlandet. Læs mere her om:
           <a href="kommendekoncerter.html">kommende koncerter</a>
           eller på
           <a href="#">Musikkoret Københavns Facebook-side</a>
@@ -69,9 +73,7 @@
 
         <p>
           Læs mere om Musikkoret Københavns
-          <a href="senestekoncerter.html">seneste koncerter</a>. Her findes
-          fotografier og koncertprogrammer, og det er også muligt at lytte til
-          koncerter afholdt i 2025 og 2024.
+          <a href="senestekoncerter.html">seneste koncerter</a>. Her findes fotografier og koncertprogrammer, og det er også muligt at lytte til koncerter afholdt i 2025 og 2024.
         </p>
       </section>
 
@@ -80,12 +82,8 @@
         <h2>Nye medlemmer</h2>
 
         <p>
-          Nye medlemmer er velkomne. Er du interesseret i at synge klassisk
-          kormusik, kan du komme til en optagelsesprøve med korets dirigent og
-          to medlemmer af korets bestyrelse. Der er tre måneders prøvetid efter
-          optagelsen. Send en e-mail til info@musikkoret.dk eller ring til
-          korets formand på 7194 7187, hvis du er interesseret i at komme til
-          optagelsesprøve.
+          Nye medlemmer er velkomne. Er du interesseret i at synge klassisk kormusik, kan du komme til en optagelsesprøve med korets dirigent og to medlemmer af korets bestyrelse. Der er tre måneders prøvetid efter optagelsen. Send en e-mail til
+          info@musikkoret.dk eller ring til korets formand på 7194 7187, hvis du er interesseret i at komme til optagelsesprøve.
         </p>
       </section>
 
@@ -94,10 +92,7 @@
         <h2>Musikkort Københavns venner</h2>
 
         <p>
-          Musikkoret har en kreds af venner, som modtager korets medlemsblad og
-          inviteres til korets koncerter. Medlemmer af Musikkoret Københavns
-          venner betaler 100 kr. årligt i kontingent. Ægtepar betaler 150 kr.
-          årligt for et fælles medlemskab.
+          Musikkoret har en kreds af venner, som modtager korets medlemsblad og inviteres til korets koncerter. Medlemmer af Musikkoret Københavns venner betaler 100 kr. årligt i kontingent. Ægtepar betaler 150 kr. årligt for et fælles medlemskab.
         </p>
       </section>
 
@@ -105,10 +100,7 @@
       <section class="bestyrelse">
         <h2>Musikkoret Københavns bestyrelse</h2>
 
-        <p>
-          Musikkoret København er en forening med en bestyrelse, som vælges på
-          korets årlige generalforsamling:
-        </p>
+        <p>Musikkoret København er en forening med en bestyrelse, som vælges på korets årlige generalforsamling:</p>
 
         <ul>
           <li>Formand: Lisa Ibenfeldt Schultz, telefon 71947187</li>
@@ -122,39 +114,45 @@
     </main>
 
     <!--FOOTER-->
-    <footer>
-      <div class="footer-heading">
+    <footer class="site-footer">
+      <div class="footer-top">
         <h3>Musikkoret København</h3>
-        <p>sang, musik & fællesskab</p>
+        <p>sang, musik &amp; fællesskab</p>
       </div>
 
-      <div class="footer-content">
-        <!--KONTAKT-->
-        <div class="footer-contact">
+      <div class="footer-kolonner">
+        <div class="kontakt">
           <h3>Kontakt os</h3>
-
-          <p>c/o Lisa Schultz</p>
-          <p>Tjørnevej 35, 2800 Lyngby</p>
-          <p>+45 71 94 71 87</p>
-          <p>info@musikkoret.dk</p>
+          <p>
+            <img src="Images/fælles/lokation-ikon-vit.svg" alt="" />
+            <span>c/o Lisa Schultz<br />Tjørnevej 35, 2800 Lyngby</span>
+          </p>
+          <p>
+            <img src="Images/fælles/Telefon-ikon.svg" alt="" />
+            <a href="tel:+4571947187">+45 71 94 71 87</a>
+          </p>
+          <p>
+            <img src="Images/fælles/mail-ikon.svg" alt="" />
+            <a href="mailto:info@musikkoret.dk">info@musikkoret.dk</a>
+          </p>
         </div>
 
-        <!--SOCIALE MEDIER-->
-        <div class="footer-social">
+        <div class="foelg">
           <h3>Følg os</h3>
-          <a href="#" aria-label="Facebook">f</a>
+          <a href="https://www.facebook.com/" aria-label="Musikkoret på Facebook">
+            <img src="Images/fælles/facebook-ikon.png" alt="" />
+          </a>
         </div>
       </div>
 
-      <div class="footer-logo">
-        <img src="billeder.forside/logo.jpg" alt="Musikkoret København logo" />
-      </div>
+      <img class="footer-logo" src="Images/fælles/Logo-ikon.svg" alt="" />
 
-      <div class="footer-bottom">
+      <div class="footer-bund">
         <a href="#">Privatlivspolitik</a>
         <p>© 2022 Musikkoret København</p>
         <a href="#">Vedtægter</a>
       </div>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>
