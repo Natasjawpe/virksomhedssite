@@ -94,7 +94,7 @@ h2 {
 
 @media (min-width: 769px) {
   .hero img {
-    height: 60vh; /* lite högre på desktop */
+    height: 65vh; /* lite högre på desktop */
   }
 }
 
