@@ -24,7 +24,7 @@ html {
 @media (min-width: 769px) {
   html {
     --font-p: 1.25rem;
-    --font-h3: 1.75rem;
+    --font-h3: 1.5rem;
     --font-h2: 2.5rem;
     --font-h1: 3.125rem;
     --font-footer: 0.94rem;
@@ -179,6 +179,12 @@ header {
   padding-left: 1.2rem;
 }
 
+.bestyrelse li {
+  font-family: "Ancizar Serif", serif;
+  font-weight: 300;
+  font-size: var(--font-p);
+}
+
 /* FOOTER */
 footer {
   background-color: var(--color-purple);
@@ -262,6 +268,13 @@ footer a {
   text-align: center;
   border-top: 1px solid white;
   padding: var(--space-1);
+}
+
+.footer-logo img {
+  width: 75px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
 }
 
 /* Nederste tekst */
