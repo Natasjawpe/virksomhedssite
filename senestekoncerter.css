@@ -75,6 +75,78 @@ h2 {
   color: var(--color-purple);
 }
 
+/* FOOTER */
+.site-footer {
+  background-color: var(--color-purple);
+  padding: var(--space-2) 5% var(--space-1);
+  margin-top: var(--space-3);
+}
+
+.site-footer h3 {
+  color: white;
+  margin: 0 0 var(--space-1);
+}
+
+.site-footer p,
+.site-footer a {
+  color: white;
+  font-size: var(--font-footer);
+  text-decoration: none;
+}
+
+.footer-top {
+  text-align: center;
+  padding-bottom: var(--space-1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.footer-top h3 {
+  margin: 0;
+}
+
+.footer-top p {
+  margin: 0.2rem 0 0;
+}
+
+.footer-kolonner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: var(--space-1) 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.kontakt {
+  padding-right: var(--space-1);
+  border-right: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.foelg {
+  padding-left: var(--space-1);
+}
+
+.kontakt p {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-05);
+}
+
+.kontakt img,
+.foelg img {
+  width: 16px;
+}
+
+.footer-logo {
+  display: block;
+  width: 50px;
+  margin: var(--space-1) auto;
+}
+
+.footer-bund {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
 /* EGEN CSS */
 /*Mobile first*/
 /* Billeder - alle */
@@ -158,16 +230,17 @@ button:hover {
   border-radius: 10px;
   padding: 0;
   gap: 0;
+  cursor: pointer;
 }
-.tidslinje h2 {
+.tidslinje a {
   flex: 1;
   text-align: center;
   margin: 0;
   padding: 15px 5px;
-  font-size: var(--font-h2);
+  font-size: var(--font-p);
 }
 
-.tidslinje h2:not(:last-child) {
+.tidslinje a:not(:last-child) {
   border-right: 3px solid var(--color-purple);
 }
 
