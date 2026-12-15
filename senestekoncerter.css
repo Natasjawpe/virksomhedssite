@@ -75,6 +75,12 @@ h2 {
   color: var(--color-purple);
 }
 
+/* Hero-billede*/
+.herobillede {
+  width: 100%;
+  display: block;
+}
+
 /* FOOTER */
 .site-footer {
   background-color: var(--color-purple);
@@ -157,10 +163,6 @@ img {
   height: auto;
 }
 
-.herobillede {
-  width: 100%;
-  display: block;
-}
 #billede2 {
   height: 230px;
   object-fit: cover;

@@ -74,6 +74,11 @@ h1,
 h2 {
   color: var(--color-purple);
 }
+/* Hero-billede*/
+.herobillede {
+  width: 100%;
+  display: block;
+}
 
 /* FOOTER */
 .site-footer {
