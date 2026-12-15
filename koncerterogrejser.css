@@ -197,3 +197,94 @@ main img {
   max-width: 100%;
   height: auto;
 }
+
+.galleri-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;   
+  gap: var(--space-1);            
+}
+
+.galleri-grid img {
+  width: 100%;
+  aspect-ratio: 1 / 1;            
+  object-fit: cover;                
+  display: block;
+}
+
+.frihedsfest-billeder {
+  display: flex;               /* bredvid varandra */
+  gap: var(--space-2);         /* mellanrum mellan bilderna */
+  align-items: flex-start;     /* båda börjar i toppen */
+  margin-bottom: var(--space-3);
+}
+
+.frihedsfest-billeder img {
+  width: 40%;                  /* varje bild tar 40 % av bredden */
+  display: block;
+}
+
+/* bild plus text */
+
+.bild-med-tekst {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-1);
+  margin: var(--space-2) 0;
+}
+
+.bild-med-tekst img {
+  width: 45%;
+  max-width: 300px;
+}
+
+.bild-med-tekst p {
+  flex: 1;
+}
+
+/* To billeder ved siden af hinanden */
+.billedpar {
+  display: flex;
+  gap: var(--space-1);
+  margin-top: var(--space-1);
+  align-items: flex-start; 
+}
+
+.billedpar img {
+  width: 50%;
+  max-width: 250px;
+  object-fit: cover;
+}
+
+/* bildgalleri Grundtvigskirken */
+.billedgalleri-Grundtvigskirken{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-1);
+  margin-top: var(--space-1);
+}
+
+.billedgalleri-Grundtvigskirken img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+/* Knapper */
+.knap {
+  display: block;
+  width: fit-content;
+  margin: var(--space-2) auto;
+  padding: var(--space-05) var(--space-2);
+
+  background-color: var(--color-purple);
+  color: white;
+  border-radius: 999px;
+  text-decoration: none;
+
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.5rem;
+}
+
+.knap:hover {
+  background-color: var(--color-hover);
+}

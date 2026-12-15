@@ -84,6 +84,23 @@ h2 {
 
 /* EGEN CSS */
 
+.hero {
+  margin-left: calc(50% - 50vw);   /* går ut till vänster kant */
+  margin-right: calc(50% - 50vw);  /* går ut till höger kant */
+}
+
+.hero img {
+  width: 100%;
+  height: auto;                /* höjd på mobil */
+  display: block;
+}
+
+@media (min-width: 769px) {
+  .hero img {
+    height: 60vh;              /* lite högre på desktop */
+  }
+}
+
 /* FOOTER */
 .site-footer {
   background-color: var(--color-purple);
