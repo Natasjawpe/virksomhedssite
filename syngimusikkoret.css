@@ -37,24 +37,29 @@ p {
   font-family: "Roboto", sans-serif;
   font-weight: 300;
   font-size: var(--font-p);
+  line-height: 1.7;
+  color: #333333;
 }
 
 h3 {
   font-family: "Roboto", sans-serif;
   font-weight: 600;
   font-size: var(--font-h3);
+  color: var(--color-purple);
 }
 
 h2 {
   font-family: "Cormorant Garamond", serif;
-  font-weight: 300;
+  font-weight: 400;
   font-size: var(--font-h2);
+  color: var(--color-purple);
 }
 
 h1 {
   font-family: "Cormorant Garamond", serif;
-  font-weight: 700;
+  font-weight: 500;
   font-size: var(--font-h1);
+  color: var(--color-purple);
 }
 
 /* Body */
@@ -201,6 +206,8 @@ nav:has(.nav-menu.active) .close-menu {
   color: white;
   font-size: var(--font-footer);
   text-decoration: none;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
 }
 
 .footer-top {
@@ -282,3 +289,47 @@ nav:has(.nav-menu.active) .close-menu {
   }
 }
 /* EGEN CSS */
+
+/* TIDSLINJE – KONCERTER OG REJSER */
+.tidslinje2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0;
+  width: 95%;
+  margin: var(--space-2) auto;
+  border: 1px solid var(--color-purple);
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 0;
+}
+
+/* ÅRSTAL – LINKS I TIDSLINJEN */
+.tidslinje2 a {
+  display: block;
+  flex: 1;
+  text-align: center;
+  padding: var(--space-05) var(--space-1);
+  color: var(--color-purple);
+  text-decoration: none;
+  font-family: "Roboto", sans-serif;
+  font-size: var(--font-p);
+  border-right: 1px solid var(--color-purple);
+}
+
+/* FJERN STREG EFTER SIDSTE ÅRSTAL */
+.tidslinje2 a:last-child {
+  border-right: none;
+}
+
+/* VALGT ÅRSTAL */
+.tidslinje2 a.aktiv {
+  background-color: var(--color-purple);
+  color: white;
+}
+
+/* HOVER */
+.tidslinje2 a:hover {
+  background-color: var(--color-hover);
+  color: white;
+}
