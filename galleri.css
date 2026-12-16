@@ -339,7 +339,8 @@ nav:has(.nav-menu.active) .close-menu {
 /* Galleri billeder */
 .galleri-aar img,
 .galleri-historie img,
-.galleri-koncerterogrejser img {
+.galleri-koncerterogrejser img,
+.galleri-ture img {
   width: 100%;
   height: 180px;
   object-fit: cover;
@@ -378,7 +379,8 @@ nav:has(.nav-menu.active) .close-menu {
 /* Billedgrid */
 .galleri-aar,
 .galleri-historie,
-.galleri-koncerterogrejser {
+.galleri-koncerterogrejser,
+.galleri-ture {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: var(--space-1);
