@@ -341,10 +341,376 @@ button {
   color: white;
 }
 
+/*BILLEDER*/
 main img {
   max-width: 100%;
   height: auto;
 }
+
+/*Idræthuset 4 billeder: grid*/
+.idrætshuset-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.idrætshuset-billeder img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+/*Strengekorets fane*/
+.strengekoretsfane {
+  max-width: 70%;
+  height: auto;
+  display: block;
+}
+
+/*Koncert billeder*/
+.koncert-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.koncert-billeder figure {
+  margin: 0;
+}
+
+.koncert-billeder img {
+  width: 100%;
+  height: 150px;
+}
+
+/*Jubilæums billeder*/
+.jubilæums-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.jubilæums-billeder figure {
+  margin: 0;
+}
+
+.jubilæums-billeder img {
+  width: 100%;
+  height: 150px;
+}
+
+/*Færøerne billeder*/
+.færøerne-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.færøerne-billeder figure {
+  margin: 0;
+}
+
+.færøerne-billeder img {
+  width: 100%;
+  height: auto;
+}
+
+/*Norge billeder*/
+.norge-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.norge-billeder img {
+  width: 100%;
+  height: auto;
+}
+
+.norge-billeder img:first-child {
+  grid-column: 1 / 3;
+}
+
+/*1959 tivoli billede*/
+.tivoli-billede {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/*1961 -1969 tivoli billeder*/
+.tivoli-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.tivoli-billeder figure {
+  margin: 0;
+}
+
+.tivoli-billeder img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Programmer fra 1960'erne */
+.program-billede {
+  max-width: 70%;
+  height: auto;
+}
+
+/* Alexandrine billeder */
+.alexandrine-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.alexandrine-billeder img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Bethesda billeder */
+.bethesda-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.bethesda-billeder img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Hamburg billeder */
+.hamburg-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.hamburg-billeder img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.hamburg-billeder img:first-child {
+  grid-column: 1 / 3;
+}
+
+/* Billeder fra 1970'erne */
+.billeder-1970 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.billeder-1970 figure {
+  margin: 0;
+}
+
+.billeder-1970 img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Billedpar med solister */
+.billedpar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.billedpar img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+/* Jubilæumskoncertens program */
+.jubilæumsprogram {
+  width: 70%;
+  height: auto;
+  display: block;
+}
+
+/* Nyvangskirken */
+.nyvangskirken-billede {
+  width: 70%;
+  height: auto;
+}
+
+/* 25 års jubilæumsbilleder */
+.jubilaeum-25-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.jubilaeum-25-billeder img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.jubilaeum-25-billeder img:first-child {
+  grid-column: 1 / 3;
+}
+
+/* Stadtlohner billeder */
+.stadtlohner-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.stadtlohner-billeder img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Helligåndskirken billeder */
+.helligaandskirken-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.helligaandskirken-billeder img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Rom billeder */
+.rom-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.rom-billeder figure {
+  margin: 0;
+}
+
+.rom-billeder img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.rom-billeder .pave-billede {
+  grid-column: 1 / 3;
+}
+
+.rom-billeder .pave-billede img {
+  height: auto;
+}
+
+/* Hamburg galleri */
+.hamburg-galleri {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.hamburg-galleri img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.hamburg-galleri .hamburg-hovedbillede {
+  grid-column: 1 / 3;
+  height: auto;
+}
+
+/* Hamburg program og billeder */
+.hamburg-program {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.hamburg-program img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.hamburg-program .program-billede {
+  grid-column: 1 / 3;
+  height: auto;
+}
+
+/* Hamburg program og billeder */
+.hamburg-program {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.hamburg-program img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Polen billeder */
+.polen-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.polen-billeder p {
+  grid-column: 1 / 3;
+}
+
+.polen-billeder img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Holstebro billeder */
+.holstebro-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.holstebro-billeder img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Bånd billeder */
+.baand-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.baand-billeder img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* NÅET HERTIL */
 
 .galleri-grid {
   display: grid;

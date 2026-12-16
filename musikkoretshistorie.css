@@ -298,7 +298,7 @@ button {
 
 /* EGEN CSS */
 
-/* TIDSLINJE – KONCERTER OG REJSER */
+/* TIDSLINJE */
 .tidslinje2 {
   display: flex;
   flex-wrap: wrap;
@@ -312,7 +312,7 @@ button {
   padding: 0;
 }
 
-/* ÅRSTAL – LINKS I TIDSLINJEN */
+/* Årstal - links i tidslinjen */
 .tidslinje2 a {
   display: block;
   flex: 1;
@@ -325,19 +325,47 @@ button {
   border-right: 1px solid var(--color-purple);
 }
 
-/* FJERN STREG EFTER SIDSTE ÅRSTAL */
+/* Fjern streg efter sidste årstal */
 .tidslinje2 a:last-child {
   border-right: none;
 }
 
-/* VALGT ÅRSTAL */
+/* Valgt årstal */
 .tidslinje2 a.aktiv {
   background-color: var(--color-purple);
   color: white;
 }
 
-/* HOVER */
+/* Hover */
 .tidslinje2 a:hover {
   background-color: var(--color-hover);
   color: white;
+}
+
+/* BILLEDER */
+main > img,
+.solist img {
+  width: 60%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Henning fødselsdags billeder  */
+.henning-billeder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.henning-billeder img {
+  width: 100%;
+  height: auto;
+}
+
+/* Solist billeder  */
+.solist-overskrift img {
+  width: 170px;
+  height: 200px;
+  object-fit: cover;
 }
