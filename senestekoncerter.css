@@ -80,10 +80,6 @@ h2 {
 }
 
 /* Hero-billede*/
-.herobillede {
-  width: 100%;
-  display: block;
-}
 
 .hero {
   margin-left: calc(50% - 50vw); /* går ut till vänster kant */
@@ -92,8 +88,10 @@ h2 {
 
 .hero img {
   width: 100%;
-  height: auto; /* höjd på mobil */
+  height: 250px;
+  object-fit: cover;
   display: block;
+  margin: 0;
 }
 
 /* HEADER */
@@ -263,7 +261,7 @@ nav:has(.nav-menu.active) .close-menu {
 /* Hero */
 @media (min-width: 769px) {
   .hero img {
-    height: 65vh; /* lite högre på desktop */
+    height: 540px;
   }
   /* Nav */
   /* Navigation på desktop */
@@ -292,18 +290,16 @@ nav:has(.nav-menu.active) .close-menu {
 
 /* EGEN CSS */
 
-/* TIDSLINJE – KONCERTER OG REJSER */
+/* TIDSLINJE */
 .tidslinje2 {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0;
   width: 95%;
   margin: var(--space-2) auto;
   border: 1px solid var(--color-purple);
   border-radius: 12px;
   overflow: hidden;
-  padding: 0;
 }
 
 /* ÅRSTAL – LINKS I TIDSLINJEN */
@@ -314,7 +310,7 @@ nav:has(.nav-menu.active) .close-menu {
   padding: var(--space-05) var(--space-1);
   color: var(--color-purple);
   text-decoration: none;
-  font-family: "Roboto", sans-serif;
+  font-family: "Cormorant Garamond", serif;
   font-size: var(--font-p);
   border-right: 1px solid var(--color-purple);
 }
@@ -400,10 +396,8 @@ button {
   margin-bottom: 10px;
   cursor: pointer;
   transition: 0.3s;
-}
-button:hover {
-  background-color: var(--color-hover);
-  color: var(--color-background);
+  font-size: var(--font-h2);
+  font-family: "Cormorant Garamond", serif;
 }
 
 /* Tidslinje*/
@@ -453,7 +447,7 @@ button:hover {
     border-radius: 10px;
   }
   button {
-    padding: 24px 66px;
+    font-size: var(--font-h2);
   }
   /* 2026 Efterårskoncert i sct thomas kirke*/
   .sektion1 {

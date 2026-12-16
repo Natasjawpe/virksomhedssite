@@ -89,7 +89,8 @@ h2 {
 
 .hero img {
   width: 100%;
-  height: auto; /* höjd på mobil */
+  height: 250px;
+  object-fit: cover;
   display: block;
 }
 
@@ -259,8 +260,9 @@ nav:has(.nav-menu.active) .close-menu {
 /* Hero */
 @media (min-width: 769px) {
   .hero img {
-    height: 65vh; /* lite högre på desktop */
+    height: 540px;
   }
+
   /* Nav */
   /* Navigation på desktop */
   .menu-button,
@@ -283,6 +285,17 @@ nav:has(.nav-menu.active) .close-menu {
 
   .nav-menu li:first-child {
     display: none;
+  }
+}
+
+button {
+  font-size: var(--font-h2);
+  font-family: "Cormorant Garamond", serif;
+}
+
+@media (min-width: 769px) {
+  button {
+    font-size: var(--font-h2);
   }
 }
 
@@ -385,5 +398,8 @@ nav:has(.nav-menu.active) .close-menu {
 
 .bestyrelse ul {
   padding-left: 1.2rem;
+  font-size: var(--font-p);
   font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  line-height: 1.5;
 }

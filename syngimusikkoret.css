@@ -81,11 +81,6 @@ h2 {
 }
 
 /* Hero-billede*/
-.herobillede {
-  width: 100%;
-  display: block;
-}
-
 .hero {
   margin-left: calc(50% - 50vw); /* går ut till vänster kant */
   margin-right: calc(50% - 50vw); /* går ut till höger kant */
@@ -93,7 +88,8 @@ h2 {
 
 .hero img {
   width: 100%;
-  height: auto; /* höjd på mobil */
+  height: 250px;
+  object-fit: cover;
   display: block;
 }
 
@@ -263,7 +259,7 @@ nav:has(.nav-menu.active) .close-menu {
 /* Hero */
 @media (min-width: 769px) {
   .hero img {
-    height: 65vh; /* lite högre på desktop */
+    height: 540px;
   }
   /* Nav */
   /* Navigation på desktop */
@@ -289,48 +285,28 @@ nav:has(.nav-menu.active) .close-menu {
     display: none;
   }
 }
+
+button {
+  font-size: var(--font-h2);
+  font-family: "Cormorant Garamond", serif;
+}
+@media (min-width: 769px) {
+  button {
+    font-size: var(--font-h2);
+  }
+}
 /* EGEN CSS */
 
-/* TIDSLINJE – KONCERTER OG REJSER */
-.tidslinje2 {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0;
-  width: 95%;
-  margin: var(--space-2) auto;
-  border: 1px solid var(--color-purple);
-  border-radius: 12px;
-  overflow: hidden;
-  padding: 0;
+/* Ikoner */
+.adresse img {
+  height: auto;
+  width: 20px;
+  vertical-align: middle;
 }
 
-/* ÅRSTAL – LINKS I TIDSLINJEN */
-.tidslinje2 a {
-  display: block;
-  flex: 1;
-  text-align: center;
-  padding: var(--space-05) var(--space-1);
-  color: var(--color-purple);
-  text-decoration: none;
-  font-family: "Roboto", sans-serif;
-  font-size: var(--font-p);
-  border-right: 1px solid var(--color-purple);
-}
-
-/* FJERN STREG EFTER SIDSTE ÅRSTAL */
-.tidslinje2 a:last-child {
-  border-right: none;
-}
-
-/* VALGT ÅRSTAL */
-.tidslinje2 a.aktiv {
-  background-color: var(--color-purple);
-  color: white;
-}
-
-/* HOVER */
-.tidslinje2 a:hover {
-  background-color: var(--color-hover);
-  color: white;
+/* Ikoner - desktop */
+@media (min-width: 769px) {
+  .adresse img {
+    width: 30px;
+  }
 }
