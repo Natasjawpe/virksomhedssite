@@ -81,10 +81,6 @@ h2 {
 }
 
 /* Hero-billede*/
-.herobillede {
-  width: 100%;
-  display: block;
-}
 
 .hero {
   margin-left: calc(50% - 50vw); /* går ut till vänster kant */
