@@ -4,9 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Musikkorets historie</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:wght@600&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+
     <link rel="stylesheet" href="musikkoretshistorie.css" />
     <script src="tidslinje.js" defer></script>
   </head>
@@ -15,7 +17,7 @@
     <header>
       <div class="logo">
         <a href="index.html">
-          <img src="billeder.forside/logo.jpg" alt="logo" />
+          <img src="Images/fælles/logo-sort.svg" alt="logo" />
         </a>
       </div>
 
@@ -36,7 +38,7 @@
           <li><a href="syngimusikkoret.html">Syng i Musikkoret København</a></li>
           <li><a href="kommendekoncerter.html">Kommende koncerter</a></li>
           <li><a href="senestekoncerter.html">Seneste koncerter</a></li>
-          <li><a href="musikkoretshistorie.html">Musikkorets historie</a></li>
+          <li><a href="musikkoretshistorie.html" class="aktiv">Musikkorets historie</a></li>
           <li><a href="koncerterogrejser.html">Koncerter og rejser</a></li>
           <li><a href="galleri.html">Galleri</a></li>
         </ul>
@@ -44,7 +46,7 @@
     </header>
     <main>
       <section class="hero">
-        <img src="images/syngimusikkoret/bild1.jpeg" alt="Musikkoret står samlet på en græsplet" />
+        <img src="Images/musikkoretshistorie/musikkoretshistorehero.JPG" alt="" />
       </section>
 
       <h1>Musikkorets historie 1951-1959</h1>
@@ -60,8 +62,7 @@
       </p>
       <img src="Images/historie/paven.jpg" alt="" />
 
-      <h2>Henning Madsen, Musikkorets stifter og første dirigen</h2>
-      <h3>Korets grundlæggelse og de første år</h3>
+      <h2>Korets grundlæggelse og de første år</h2>
       <p>
         Musikkoret Bethesda blev stiftet af Henning Madsen, som også var korets første dirigent. Henning Madsen blev født i 1925 i Møborg i Vestjylland og er opvokset på familiens gartneri, hvor han tog del i arbejdet i løbet af sin barndom og
         tidlige ungdom. Hjemmet var præget af det slidsomme arbejde i gartneriet, en stærk tro og musik og sang i den sparsomme fritid. Højdepunkterne var timerne hos klaverlæreren og de rolige stunder ved tangenterne. Som værnepligtig kom Henning
@@ -70,14 +71,14 @@
       </p>
       <img src="Images/historie/henningmadsen.jpg" alt="" />
 
-      <h3>Musikken og besættelsestiden</h3>
+      <h2>Musikken og besættelsestiden</h2>
       <p>
         I sine unge år i Vestjylland deltog Henning Madsen i frihedskampen under den tyske besættelse af Danmark. Dette såede en trang til frihed i den unge Henning.  Musikkoret har derfor gennem de første 40 år holdt flere koncerter til minde om
         Danmarks befrielse i 1945. Særligt mindekoncerten i Holstebro kirke i 1985 gjorde et stort indtryk på Henning Madsen. 
       </p>
       <img src="Images/historie/besættelsestiden.jpg" alt="" />
 
-      <h3>En musikalsk leder</h3>
+      <h2>En musikalsk leder</h2>
       <p>
         I bogen "Mørkets gys, frihedens lys" fra 2014 har Henning Madsen beskrevet begivenhederne under besættelsen, herunder kampen for at redde overlevende soldater fra et engelsk fly, som blev skudt ned i nærheden af Henning Madsens bopæl.
         Musikkoret Bethesda nåede meget stor anerkendelse både i Danmark og i udlandet, hvilket i høj grad skyldes Henning Madsens talent og store indsats med at drive koret frem og stå for den musikalske ledelse. Arbejdet bestod ikke kun i at svinge
@@ -85,23 +86,23 @@
       </p>
       <img src="Images/historie/henningmadsengrå.jpg" alt="" />
 
-      <h3>Et sidste kapitel i 1994</h3>
+      <h2>Et sidste kapitel i 1994</h2>
       <p>
         I 1994 valgte Henning Madsen at slutte med hvervet som dirigent for Musikkoret. Den sidste koncert med Musikkoret under Henning Madsens direktion var koncert nr. 898. Den 8. september 2025 fyldte Henning Madsen 100 år. Nuværende og tidligere
         medlemmer af Musikkoret og orkesteret var mødt frem for at ønske tillykke.  Koret sang fire sange for Henning Madsen og de øvrige fremmødte.
       </p>
-      <img src="Images/historie/1.henningmadsen100.jpg" alt="" />
-      <img src="Images/historie/2.henningmadsen100.jpg" alt="" />
-
-      <h2>Soloster gennem årene</h2>
+      <div class="henning-billeder">
+        <img src="Images/historie/2.henningmadsen100.jpg" alt="" />
+        <img src="Images/historie/1.henningmadsen100.jpg" alt="" />
+      </div>
+      <h2>Solister gennem årene</h2>
       <p>Musikkoret har haft en lang række solister, som har medvirket ved de forskellige koncerter. Det er ikke muligt at nævne dem alle her. Nedenfor er derfor kun nævnt fire solister, som har haft et langvarigt samarbejde med Musikkoret.</p>
 
       <div class="solist"></div>
       <div class="solist-overskrift">
         <img src="Images/historie/kirsten.jpg" alt="" />
         <h3>
-          Kirsten Perning
-          <br />
+          Kirsten Perning <br />
           Operasangerinde
         </h3>
       </div>
@@ -143,7 +144,10 @@
         <div class="solist-overskrift">
           <img src="Images/historie/trio.jpg" alt="" />
 
-          <h3>Dinitzen-trioen Chopinsalen i Warszawa - 1984</h3>
+          <h3>
+            Dinitzen-trioen <br />
+            Chopinsalen i Warszawa - 1984
+          </h3>
         </div>
         <p>
           Dinitzen-Trioen var fast tilknyttet Musikkoret og medvirkede i en årrække ved flere koncerter såvel i Danmark som under koncertrejserne til Italien i 1983 og Polen i 1984.
@@ -176,7 +180,7 @@
     <footer class="site-footer">
       <div class="footer-top">
         <h3>Musikkoret København</h3>
-        <p>sang, musik &amp; fællesskab</p>
+        <p>Sang, musik &amp; fællesskab</p>
       </div>
 
       <div class="footer-kolonner">
@@ -207,9 +211,9 @@
       <img class="footer-logo" src="Images/fælles/Logo-ikon.svg" alt="" />
 
       <div class="footer-bund">
-        <a href="#">Privatlivspolitik</a>
+        <a href="https://musikkoret.dk/Privatlivspolitik/Privatlivspolitik%20-%202025.pdf">Privatlivspolitik</a>
         <p>© 2022 Musikkoret København</p>
-        <a href="#">Vedtægter</a>
+        <a href="https://musikkoret.dk/Generalforsamlinger/Vedt%C3%A6gter%20for%20Musikkoret%20K%C3%B8benhavn%204.marts%202025.pdf">Vedtægter</a>
       </div>
     </footer>
     <script src="script.js"></script>

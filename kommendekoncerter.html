@@ -4,17 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kommende koncerter</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:wght@600&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+
     <link rel="stylesheet" href="kommendekoncerter.css" />
   </head>
+
   <body>
     <!--HEADER-->
     <header>
       <div class="logo">
         <a href="index.html">
-          <img src="billeder.forside/logo.jpg" alt="logo" />
+          <img src="Images/fælles/logo-sort.svg" alt="logo" />
         </a>
       </div>
 
@@ -33,7 +36,7 @@
         <ul class="nav-menu">
           <li><a href="index.html">Forside</a></li>
           <li><a href="syngimusikkoret.html">Syng i Musikkoret København</a></li>
-          <li><a href="kommendekoncerter.html">Kommende koncerter</a></li>
+          <li><a href="kommendekoncerter.html" class="aktiv">Kommende koncerter</a></li>
           <li><a href="senestekoncerter.html">Seneste koncerter</a></li>
           <li><a href="musikkoretshistorie.html">Musikkorets historie</a></li>
           <li><a href="koncerterogrejser.html">Koncerter og rejser</a></li>
@@ -41,15 +44,62 @@
         </ul>
       </nav>
     </header>
+
     <main>
       <section class="hero">
-        <img src="images/syngimusikkoret/bild1.jpeg" alt="Musikkoret står samlet på en græsplet" />
+        <img src="Images/galleri/2025Kroningshymner.jpg" alt="Musikkoret står samlet i en kirke og synger" />
+      </section>
+
+      <section class="concerts">
+        <h1 class="page-title">Kommende koncerter</h1>
+        <h2 class="intro">
+          Der er gratis adgang til alle vores koncerter <br />
+          - alle er hjerteligt velkomne!
+        </h2>
+
+        <div class="concert-container">
+          <div class="info">
+            <h3>Julekoncert 11/12</h3>
+            <p>
+              Musikkoret København synger et blandet juleprogram. <br />
+              Dirigent: Ole Reuss Schimdt.
+            </p>
+
+            <p class="tidspunkt">
+              <img src="Images/kommendekoncerter/kalender.svg" alt="Tidspunkt" />
+              Fredag den 11. december 2026 kl. 17.00.
+            </p>
+
+            <p class="adresse">
+              <img src="images/fælles/locationikon.svg" alt="Lokation" />
+              Korsvejskirken, Sigræsvej 81 i Kastrup.
+            </p>
+          </div>
+
+          <div class="info">
+            <h3>Sommerkoncert 20/05</h3>
+            <p>Musikkoret København synger et blandet program med klassisk kormusik og danske sange og salmer.</p>
+
+            <p class="tidspunkt">
+              <img src="Images/kommendekoncerter/kalender.svg" alt="Tidspunkt" />
+              Torsdag den 20. maj 2027 kl. 17.00.
+            </p>
+
+            <p class="adresse">
+              <img src="images/fælles/locationikon.svg" alt="Lokation" />
+              Østervangskirken, Dommervangen 2 i Glostrup.
+            </p>
+          </div>
+        </div>
+
+        <h2 class="outro">Vi glæder os til, at se dig!</h2>
       </section>
     </main>
+
     <footer class="site-footer">
       <div class="footer-top">
         <h3>Musikkoret København</h3>
-        <p>sang, musik &amp; fællesskab</p>
+        <p>Sang, musik &amp; fællesskab</p>
       </div>
 
       <div class="footer-kolonner">
@@ -80,9 +130,9 @@
       <img class="footer-logo" src="Images/fælles/Logo-ikon.svg" alt="" />
 
       <div class="footer-bund">
-        <a href="#">Privatlivspolitik</a>
+        <a href="https://musikkoret.dk/Privatlivspolitik/Privatlivspolitik%20-%202025.pdf">Privatlivspolitik</a>
         <p>© 2022 Musikkoret København</p>
-        <a href="#">Vedtægter</a>
+        <a href="https://musikkoret.dk/Generalforsamlinger/Vedt%C3%A6gter%20for%20Musikkoret%20K%C3%B8benhavn%204.marts%202025.pdf">Vedtægter</a>
       </div>
     </footer>
     <script src="script.js"></script>

@@ -24,8 +24,8 @@ html {
 @media (min-width: 769px) {
   html {
     --font-p: 1.25rem;
-    --font-h3: 1.75rem;
-    --font-h2: 2.5rem;
+    --font-h3: 1.5rem;
+    --font-h2: 2rem;
     --font-h1: 3.125rem;
     --font-footer: 0.94rem;
   }
@@ -34,27 +34,32 @@ html {
 /* FÆLLESINDSTILINGER */
 /* Fælles tekst */
 p {
-  font-family: "Ancizar Serif", serif;
+  font-family: "Roboto", sans-serif;
   font-weight: 300;
   font-size: var(--font-p);
+  line-height: 1.5;
+  color: #333333;
 }
 
 h3 {
-  font-family: "Ancizar Serif", serif;
+  font-family: "Roboto", sans-serif;
   font-weight: 600;
   font-size: var(--font-h3);
+  color: var(--color-purple);
 }
 
 h2 {
   font-family: "Cormorant Garamond", serif;
-  font-weight: 300;
+  font-weight: 400;
   font-size: var(--font-h2);
+  color: var(--color-purple);
 }
 
 h1 {
   font-family: "Cormorant Garamond", serif;
-  font-weight: 700;
+  font-weight: 500;
   font-size: var(--font-h1);
+  color: var(--color-purple);
 }
 
 /* Body */
@@ -73,6 +78,19 @@ main {
 h1,
 h2 {
   color: var(--color-purple);
+}
+
+/* Hero*/
+.hero {
+  margin-left: calc(50% - 50vw); /* går ut till vänster kant */
+  margin-right: calc(50% - 50vw); /* går ut till höger kant */
+}
+
+.hero img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
 }
 
 /* HEADER */
@@ -108,6 +126,8 @@ header {
   width: 100%;
   height: 2px;
   background-color: var(--color-purple);
+  transition: all 0.3s ease;
+  cursor: pointer;
 }
 
 /* BURGERMENU */
@@ -136,18 +156,24 @@ nav {
 }
 /* Links i menuen */
 .nav-menu a {
+  display: block;
   text-decoration: none;
   color: var(--color-purple);
-  font-family: "Ancizar Serif", serif;
+  font-family: "Roboto", sans-serif;
   font-size: var(--font-p);
+}
+
+.nav-menu a.aktiv {
+  text-decoration: underline;
+  text-underline-offset: 6px;
 }
 
 /* LUKKEKNAP */
 .close-menu {
   display: none;
   position: absolute;
-  top: 15px;
-  right: 15px;
+  top: 20px;
+  right: 5px;
   background: none;
   border: none;
   color: var(--color-purple);
@@ -159,9 +185,12 @@ nav {
 nav:has(.nav-menu.active) .close-menu {
   display: block;
 }
-/* Giver plads til krydset over menupunkterne */
-.nav-menu.active {
-  padding-top: 4rem;
+
+/* BODY */
+body {
+  background-color: var(--color-background);
+  margin: 0;
+  line-height: 1.5;
 }
 
 /* FOOTER */
@@ -181,6 +210,8 @@ nav:has(.nav-menu.active) .close-menu {
   color: white;
   font-size: var(--font-footer);
   text-decoration: none;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
 }
 
 .footer-top {
@@ -231,12 +262,89 @@ nav:has(.nav-menu.active) .close-menu {
   align-items: center;
 }
 
+/* DESKTOP */
+/* Hero */
+@media (min-width: 769px) {
+  .hero img {
+    height: 540px;
+  }
+
+  /* Nav */
+  /* Navigation på desktop */
+  .menu-button,
+  .close-menu {
+    display: none;
+  }
+  .nav-menu {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    width: auto;
+    box-shadow: none;
+    gap: 2rem;
+    padding: 0;
+  }
+
+  .nav-menu a {
+    font-size: 1rem;
+  }
+
+  .nav-menu li:first-child {
+    display: none;
+  }
+}
+
 /* EGEN CSS */
+
+/* TIDSLINJE – KONCERTER OG REJSER */
+.tidslinje2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0;
+  width: 95%;
+  margin: var(--space-2) auto;
+  border: 1px solid var(--color-purple);
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 0;
+}
+
+/* ÅRSTAL – LINKS I TIDSLINJEN */
+.tidslinje2 a {
+  display: block;
+  flex: 1;
+  text-align: center;
+  padding: var(--space-05) var(--space-1);
+  color: var(--color-purple);
+  text-decoration: none;
+  font-family: "Roboto", sans-serif;
+  font-size: var(--font-p);
+  border-right: 1px solid var(--color-purple);
+}
+
+/* FJERN STREG EFTER SIDSTE ÅRSTAL */
+.tidslinje2 a:last-child {
+  border-right: none;
+}
+
+/* VALGT ÅRSTAL */
+.tidslinje2 a.aktiv {
+  background-color: var(--color-purple);
+  color: white;
+}
+
+/* HOVER */
+.tidslinje2 a:hover {
+  background-color: var(--color-hover);
+  color: white;
+}
 
 /* Galleri billeder */
 .galleri-aar img,
 .galleri-historie img,
-.galleri-koncerterogrejser img {
+.galleri-koncerterogrejser img,
+.galleri-ture img {
   width: 100%;
   height: 180px;
   object-fit: cover;
@@ -245,7 +353,8 @@ nav:has(.nav-menu.active) .close-menu {
 
 .galleri-aar h2,
 .galleri-historie h2,
-.galleri-koncerterogrejser h2 {
+.galleri-koncerterogrejser h2,
+.galleri-ture h2 {
   grid-column: 1 / -1;
 }
 
@@ -255,25 +364,35 @@ nav:has(.nav-menu.active) .close-menu {
 }
 
 .galleri-mappe summary {
-  font-family: "Ancizar Serif", serif;
+  font-family: "Roboto", sans-serif;
   font-size: var(--font-h3);
+  font-weight: 600;
+  color: var(--color-purple);
   cursor: pointer;
+  list-style-type: circle;
+}
+
+.galleri-mappe summary:hover {
+  cursor: pointer;
+  text-decoration: underline;
 }
 
 /* Billedgrid */
 .galleri-aar,
 .galleri-historie,
-.galleri-koncerterogrejser {
+.galleri-koncerterogrejser,
+.galleri-ture {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: var(--space-1);
+  gap: var(--space-2);
 }
 
 /* Billedgrid - desktop  */
 @media (min-width: 769px) {
   .galleri-aar,
   .galleri-historie,
-  .galleri-koncerterogrejser {
+  .galleri-koncerterogrejser,
+  .galleri-ture {
     grid-template-columns: repeat(4, 1fr);
   }
 }
@@ -281,7 +400,8 @@ nav:has(.nav-menu.active) .close-menu {
 /* Hover effekt */
 .galleri-aar img:hover,
 .galleri-historie img:hover,
-.galleri-koncerterogrejser img:hover {
+.galleri-koncerterogrejser img:hover,
+.galleri-ture img:hover {
   transform: scale(1.03);
   transition: transform 0.3s ease;
 }
@@ -289,7 +409,8 @@ nav:has(.nav-menu.active) .close-menu {
 /* Billeder og billedtekster */
 .galleri-aar figure,
 .galleri-historie figure,
-.galleri-koncerterogrejser figure {
+.galleri-koncerterogrejser figure,
+.galleri-ture figure {
   margin: 0;
 }
 

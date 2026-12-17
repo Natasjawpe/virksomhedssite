@@ -4,12 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Galleri</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:wght@600&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
+
     <link rel="stylesheet" href="galleri.css" />
   </head>
   <body>
@@ -17,7 +19,7 @@
     <header>
       <div class="logo">
         <a href="index.html">
-          <img src="billeder.forside/logo.jpg" alt="logo" />
+          <img src="Images/fælles/logo-sort.svg" alt="logo" />
         </a>
       </div>
 
@@ -42,13 +44,115 @@
           <li><a href="senestekoncerter.html">Seneste koncerter</a></li>
           <li><a href="musikkoretshistorie.html">Musikkorets historie</a></li>
           <li><a href="koncerterogrejser.html">Koncerter og rejser</a></li>
-          <li><a href="galleri.html">Galleri</a></li>
+          <li><a href="galleri.html" class="aktiv">Galleri</a></li>
         </ul>
       </nav>
     </header>
     <main>
+      <section class="hero">
+        <img
+          src="Images/galleri/16-Lukas stift. kirke.jpg"
+          alt="Musikkoret står samlet i en kirke og synger"
+        />
+      </section>
+
       <h1>Galleri</h1>
       <h2>Se billeder fra Musikkoret Københavns koncerter og fællesskab.</h2>
+
+      <details class="galleri-mappe">
+        <summary>Koret på tur</summary>
+
+        <section class="galleri-ture">
+          <h2>2026</h2>
+
+          <figure>
+            <img src="Images/galleri/2026Frederiksberg1.jpg" alt="" />
+            <figcaption>
+              2026 15 november. Koncert i Sankt Thomas kirke, Frederiksberg
+            </figcaption>
+          </figure>
+
+          <figure>
+            <img src="Images/galleri/2026frokost.jpg" alt="" />
+            <figcaption>
+              2026 The Crucifixion i Korsvejskirken - frokost
+            </figcaption>
+          </figure>
+
+          <figure>
+            <img src="Images/galleri/2026Nansensgade.jpg" alt="" />
+            <figcaption>2026 The Crucifixion i Nansensgade</figcaption>
+          </figure>
+
+          <figure>
+            <img src="Images/galleri/2026Nansensgadeprog.jpg" alt="" />
+            <figcaption>
+              2026 The Crucifixion i Nansensgade - programmer
+            </figcaption>
+          </figure>
+
+          <figure>
+            <img src="Images/galleri/2026Korsvejskirken.jpg" alt="" />
+            <figcaption>2026 The Crucifixion i Korsvejskirken</figcaption>
+          </figure>
+
+          <figure>
+            <img src="Images/galleri/2026Korsvejskirken2.jpg" alt="" />
+            <figcaption>2026 The Crucifixion i Korsvejskirken</figcaption>
+          </figure>
+
+          <figure>
+            <img src="Images/galleri/2026plakat.jpg" alt="" />
+            <figcaption>
+              2026 The Crucifixion i Korsvejskirken plakat
+            </figcaption>
+          </figure>
+        </section>
+
+        <section class="galleri-ture">
+          <h2>2025</h2>
+
+          <figure>
+            <img src="Images/galleri/2025plakat.jpg" alt="" />
+            <figcaption>
+              2025-11-09 Plakat ved Sankt Thomas Kirke, Frederiksberg
+            </figcaption>
+          </figure>
+
+          <figure>
+            <img src="Images/galleri/2025Frederiksberg.jpg" alt="" />
+            <figcaption>
+              Musikkorets koncert i Sankt Thomas Kirke, Frederiksberg.
+            </figcaption>
+          </figure>
+
+          <figure>
+            <img src="Images/galleri/2025Middag-med-gæster.jpg" alt="" />
+            <figcaption>Middag med gæster fra Ålem Kyrkokör.</figcaption>
+          </figure>
+
+          <figure>
+            <img src="Images/galleri/2025Kroningshymner.jpg" alt="" />
+            <figcaption>
+              Kroningshymner med orkester i Korsvejskirken.
+            </figcaption>
+          </figure>
+
+          <figure>
+            <img src="Images/galleri/2025Orkesterprøve.jpg" alt="" />
+            <figcaption>
+              Orkesterprøve i Korsvejskirken før Kroningshymner
+            </figcaption>
+          </figure>
+
+          <figure>
+            <img src="Images/galleri/2025Orkesterprøve.jpg" alt="" />
+            <figcaption>
+              Orkesterprøve i Korsvejskirken før Kroningshymner
+            </figcaption>
+          </figure>
+        </section>
+      </details>
 
       <details class="galleri-mappe">
         <summary>Koncerter</summary>
@@ -57,20 +161,12 @@
           <h2>Koncerter 2026</h2>
           <figure>
             <img src="Images/galleri/efterårskoncert.jpg" alt="" />
-            <figcaption>
-              Efterårskoncert den 15. november 2026 kl. 16.00 i Sankt Thomas
-              kirke, Rolighedsvej 16, 1958 Frederiksberg.
-            </figcaption>
+            <figcaption>Efterårskoncert i Sankt Thomas kirke.</figcaption>
           </figure>
 
           <figure>
             <img src="Images/galleri/jubilæum.jpg" alt="" />
-            <figcaption>
-              Musikkoret København fejrede korets 75 års jubilæum i Bethesda den
-              5. september 2026. Det blev en festlig dag med jubilæumskoncert og
-              visning af en film med korets stifter og første dirigent, Henning
-              Madsen.
-            </figcaption>
+            <figcaption>75 års jubilæum.</figcaption>
           </figure>
 
           <figure>
@@ -94,14 +190,8 @@
           <figure>
             <img src="Images/galleri/Guitarer-alle-fire.jpg" alt="" />
             <figcaption>
-              Fire kormedlemmer akkompagnerer koret på guitar i "Kum ba Yah" som
-              en hilsen til guitaristerne i strengekoret i 1951 og korets
-              amerikanske solist Cecilia Pharr fra Ohio i 1970'erne. Lyt til
-              <a
-                href="https://musikkoret.dk/Koncerter/2026/Jubilæumskoncert/06%20Kum%20ba%20Yah%20%28Kom%20her,%20Herre%29.mp3"
-                ><em>Kum ba Yah</em></a
-              >
-              opført ved jubilæumskoncerten.
+              Fire kormedlemmer akkompagnerer koret på guitar, opført ved
+              jubilæumskoncerten.
             </figcaption>
           </figure>
 
@@ -109,14 +199,7 @@
             <img src="Images/galleri/tidligeremedlemmer.jpg" alt="" />
             <figcaption>
               Tidligere medlemmer af koret var med på scenen og sang "Glæd dig
-              du jord" sammen med koret. Lyt til
-              <a
-                href="https://musikkoret.dk/Koncerter/2026/Jubilæumskoncert/06%20Kum%20ba%20Yah%20%28Kom%20her,%20Herre%29.mp3"
-                ><em>Glæd dig du jord</em></a
-              >
-              med aktuelle og tidligere medlemmer af Musikkoret ved
-              jubilæumskoncerten. Koncerten blev afholdt med støtte fra
-              Korsangernes Fællesråd.
+              du jord" sammen med koret.
             </figcaption>
           </figure>
 
@@ -137,7 +220,7 @@
           </figure>
 
           <figure>
-            <img src="Images/galleri/stemning1.jpg" alt="" />
+            <img src="Images/galleri/stemning1.jpeg" alt="" />
             <figcaption>
               Stemningsbilleder fra koncerten i Luthersk Missions hus Foto: Bent
               Rosenkrands
@@ -163,14 +246,6 @@
 
         <section class="galleri-aar">
           <h2>Koncerter 2025</h2>
-
-          <figure>
-            <img src="Images/galleri/taksigelskirken.jpg" alt="" />
-            <figcaption>
-              Palmesøndag den 13. april afholdt Musikkoret København en
-              passionskoncert i Taksigelseskirken på Østerbro i København.
-            </figcaption>
-          </figure>
 
           <figure>
             <img src="Images/galleri/taksigelskirken.jpg" alt="" />
@@ -478,17 +553,13 @@
 
           <figure>
             <img src="Images/galleri/Idrætshuset.jpg" alt="" />
-            <figcaption>
-              Bethesdas strengekor ved Indre Missions stormøde i Idrætshuset i
-              København den 10. september.
-            </figcaption>
+            <figcaption>Indre Missions stormøde i Idrætshuset.</figcaption>
           </figure>
 
           <figure>
             <img src="Images/galleri/Idrætshuset2.jpg" alt="" />
             <figcaption>
-              Strengekor-koncert i Idrætshuset i København, søndag den 25. april
-              1954.
+              Idrætshuset i København, søndag den 25. april 1954.
             </figcaption>
           </figure>
 
@@ -496,7 +567,7 @@
             <img src="Images/galleri/Else.jpg" alt="" />
             <figcaption>
               Koncertsangerinde Elsa Jena (til venstre) synger, akkompagneret af
-              det store strengekor for den 2500 store forsamling.
+              det store strengekor.
             </figcaption>
           </figure>
 
@@ -505,27 +576,21 @@
           <figure>
             <img src="Images/galleri/Sangkursus.jpg" alt="" />
             <figcaption>
-              Billedet er fra et sang- og musikkursus på Luthersk
-              Missionsforenings højskole i Hillerød den 23. - 30 august 1953.
+              Sang- og musikkursus på Luthersk Missionsforenings højskole.
             </figcaption>
           </figure>
 
           <figure>
             <img src="Images/galleri/Fane.jpg" alt="" />
             <figcaption>
-              I 1954 ansøger Musikkoret om en fane fra Danmarks-Samfundet. Samme
-              år modtager Bethesdas strengekor en smuk dannebrogsfane.
+              Bethesdas strengekor modtager en smuk dannebrogsfane.
               Dannebrogsfanen er ledsaget af et tildelingsbrev underskrevet af
-              arveprins Knud. Tildelingsbrevet kan ses til venstre herfor.
+              arveprins Knud.
             </figcaption>
           </figure>
 
           <figure>
             <img src="Images/galleri/Grundtvigskirken.jpg" alt="" />
-            <figcaption>
-              Dannebrogsfanen ses ovenforpå billedet fra Musikkorets 40 års
-              jubilæum ved koncerten i Grundtvigskirken i København.
-            </figcaption>
           </figure>
 
           <figure>
@@ -572,10 +637,7 @@
 
           <figure>
             <img src="Images/galleri/Grammofonplader.jpg" alt="" />
-            <figcaption>
-              Gennem årene udgav Bethesdas strengekor og senere Musikkoret
-              Bethesda en række grammofonplader.
-            </figcaption>
+            <figcaption>Bethesdas strengekors grammofonplader.</figcaption>
           </figure>
 
           <figure>
@@ -601,9 +663,7 @@
           <figure>
             <img src="Images/galleri/KBhallen.jpg" alt="" />
             <figcaption>
-              St. bededag 27. april og søndag den 29. april samledes 8000
-              mennesker i K. B. Hallen i København for at fejre 10 års jubilæum
-              for sammenslutningen af Indre Missions og Luthers
+              10 års jubilæum for sammenslutningen af Indre Missions og Luthers
               Missionsforenings strengekor.
             </figcaption>
           </figure>
@@ -611,9 +671,7 @@
           <figure>
             <img src="Images/galleri/Færøerne.jpg" alt="" />
             <figcaption>
-              1957: Bethesdas strengekor indledte et samarbejde med Svend
-              Thuelsen, som var næstformand i "Den kristelige færøiske forening
-              i Danmark" om en koncerttourné på Færøerne.
+              Bethesdas strengekor indledte et samarbejde med Svend Thuelsen.
             </figcaption>
           </figure>
 
@@ -1744,7 +1802,7 @@
     <footer class="site-footer">
       <div class="footer-top">
         <h3>Musikkoret København</h3>
-        <p>sang, musik &amp; fællesskab</p>
+        <p>Sang, musik &amp; fællesskab</p>
       </div>
 
       <div class="footer-kolonner">
@@ -1778,9 +1836,15 @@
       <img class="footer-logo" src="Images/fælles/Logo-ikon.svg" alt="" />
 
       <div class="footer-bund">
-        <a href="#">Privatlivspolitik</a>
+        <a
+          href="https://musikkoret.dk/Privatlivspolitik/Privatlivspolitik%20-%202025.pdf"
+          >Privatlivspolitik</a
+        >
         <p>© 2022 Musikkoret København</p>
-        <a href="#">Vedtægter</a>
+        <a
+          href="https://musikkoret.dk/Generalforsamlinger/Vedt%C3%A6gter%20for%20Musikkoret%20K%C3%B8benhavn%204.marts%202025.pdf"
+          >Vedtægter</a
+        >
       </div>
     </footer>
     <script src="script.js"></script>

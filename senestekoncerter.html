@@ -4,9 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Seneste koncerter</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:wght@600&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+
     <link rel="stylesheet" href="senestekoncerter.css" />
   </head>
   <body>
@@ -14,7 +16,7 @@
     <header>
       <div class="logo">
         <a href="index.html">
-          <img src="billeder.forside/logo.jpg" alt="logo" />
+          <img src="Images/fælles/logo-sort.svg" alt="logo" />
         </a>
       </div>
 
@@ -34,7 +36,7 @@
           <li><a href="index.html">Forside</a></li>
           <li><a href="syngimusikkoret.html">Syng i Musikkoret København</a></li>
           <li><a href="kommendekoncerter.html">Kommende koncerter</a></li>
-          <li><a href="senestekoncerter.html">Seneste koncerter</a></li>
+          <li><a href="senestekoncerter.html" class="aktiv">Seneste koncerter</a></li>
           <li><a href="musikkoretshistorie.html">Musikkorets historie</a></li>
           <li><a href="koncerterogrejser.html">Koncerter og rejser</a></li>
           <li><a href="galleri.html">Galleri</a></li>
@@ -44,11 +46,11 @@
 
     <main>
       <section class="hero">
-        <img src="images/syngimusikkoret/bild1.jpeg" alt="Musikkoret står samlet på en græsplet" />
+        <img src="Images/senestekoncerter/2023 23. september Maribo Domkirke.JPG" alt="Musikkoret står samlet på en græsplet" />
       </section>
-      <h1>SENEST AFHOLDTE KONCERTER</h1>
+      <h1>Seneste koncerter</h1>
       <h2>Klik for, at udforsk vores koncerter gennem årene.</h2>
-      <div class="tidslinje">
+      <div class="tidslinje2">
         <a href="#2026" class="aktiv">2026</a>
         <a href="#2025">2025</a>
         <a href="#2024">2024</a>
@@ -61,14 +63,14 @@
       <p>På koncertprogrammer mv. er nævnt de forskellige fonde og kommuner, som understøtter koncerternes gennemførelse. Musikkorets medlemmer og publikum er taknemmelige for støtten.</p>
 
       <div class="årstal">
-        <h1 id="2026">2026</h1>
-        <h1>EFTERÅRSKONCERT I SANKT THOMAS KIRKE</h1>
+        <h2 id="2026">2026</h2>
+        <h2>EFTERÅRSKONCERT I SANKT THOMAS KIRKE</h2>
         <p>Efterårskoncert den 15. november 2026 kl. 16.00 i Sankt Thomas kirke, Rolighedsvej 16, 1958 Frederiksberg.</p>
-        <h3>Koncerten blev afholdt med støtte fra Frederiksberg Kommunes Musikpulje og fra Frederiksberg Fonden.</h3>
-        <button>Koncertprogram</button>
+        <p>Koncerten blev afholdt med støtte fra Frederiksberg Kommunes Musikpulje og fra Frederiksberg Fonden.</p>
+        <button class="koncert-knap">Koncertprogram</button>
         <section class="sektion1">
           <div>
-            <h2>Medvirkende:</h2>
+            <h3>Medvirkende:</h3>
             <div class="medvirkende">
               <p><strong>Musikkoret København</strong></p>
               <strong><p>Piano:</p></strong>
@@ -86,25 +88,25 @@
           <div>
             <img id="billede2" src="Images/senestekoncerter/billede2.png" alt="Kor synger i kirke med kors i baggrund" />
             <div class="sponsorlogo">
-              <img id="billede3" src="Images/senestekoncerter/billede3.png" alt="Frederiksberg kommune" />
-              <img id="billede4" src="Images/senestekoncerter/billede4.png" alt="Frederiksberg fonden" />
+              <img id="billede3" src="Images/senestekoncerter/ffbkomune.png" alt="Frederiksberg kommune" />
+              <img id="billede4" src="Images/senestekoncerter/ffbfonden.png" alt="Frederiksberg fonden" />
             </div>
           </div>
         </section>
 
-        <h1>2026</h1>
-        <h1>75 ÅRS JUBILÆUMSKONCERT</h1>
+        <h2>2026</h2>
+        <h2>75 ÅRS JUBILÆUMSKONCERT</h2>
         <p>Afholdt den 5. september 2026 i Bethesda.</p>
         <p>Koncerten blev afholdt med støtte fra Korsangernes Fællesråd</p>
-        <button>Koncertprogram</button>
+        <button class="koncert-knap">Koncertprogram</button>
         <img src="Images/senestekoncerter/billede5.png" alt="Koncert til 75års jubilæum" />
         <p>Fire kormedlemmer akkompagnerer koret på guitar i "Kum ba Yah" som en hilsen til guitaristerne i strengekoret i 1951 og korets amerikanske solist Cecilia Pharr fra Ohio i 1970'erne</p>
         <p>Lyt til <a href="https://musikkoret.dk/Koncerter/2026/Jubil%C3%A6umskoncert/06%20Kum%20ba%20Yah%20%28Kom%20her,%20Herre%29.mp3" target="_blank">"Kum Ba Yah"</a>opført ved jubilæumskoncerten</p>
         <p>Tidligere medlemmer af koret var med på scenen og sang "Glæd dig du jord" sammen med koret.</p>
         <p>Lyt til <a href="https://musikkoret.dk/Seneste_koncerter/12%20Glæd%20dig,%20du%20jord.mp3" target="_blank">"Glæd dig du jord"</a>med aktuelle og tidligere medlemmer af Musikkoret ved jubilæumskoncerten.</p>
-        <img id="billede6" src="Images/senestekoncerter/billede6.png" alt="Korsangernes fællesråd" />
+        <img id="billede6" src="Images/senestekoncerter/korsangernesfællesråd.png" alt="Korsangernes fællesråd" />
 
-        <h2>Jubilæumsfilm med Musikkorets stifter Henning Madsen</h2>
+        <h3>Jubilæumsfilm med Musikkorets stifter Henning Madsen</h3>
         <p>Se filmen her: <a href="https://www.youtube.com/watch?v=0t8QZXvdl-8" target="_blank">Jubilæumshilsen med Henning Madsen</a></p>
         <p>I filmen taler Henning Madsen om det store arbejde med at etablere kor og orkester i 1950'erne og om korets højdepunkter, herunder mødet med Pave Johannes Paul II i Rom.</p>
         <p>Henning Madsen ser også tilbage på det gode samarbejde med Louise Adrian, som efterfulgte Henning som dirigent i 1994</p>
@@ -116,15 +118,15 @@
           </video>
         </a>
 
-        <h1>2026</h1>
-        <h1>JOHN STAINERS "THE CRUCIFIXION"</h1>
+        <h2>2026</h2>
+        <h2>JOHN STAINERS "THE CRUCIFIXION"</h2>
         <p>Afholdt i Luthersk Missions hus, den 28. april 2026 på Nansensgade 94 og den 29. april 2026 (langfredag) i Korsvejskirken.</p>
         <p>Koncerterne blev afholdt med støtte fra Knud Højgaards Fond, Dansk Tennisfond, Aage og Johanne Louis-Hansens Fond, Nordjyllandsfonden, William Demant Fonden og Korsangernes Fællesrråd</p>
-        <button>Koncertprogram</button>
+        <button class="koncert-knap">Koncertprogram</button>
         <img src="Images/senestekoncerter/billede8.png" alt="koncert på Nansensgade" />
         <section class="sektion2">
           <div>
-            <h2>Koncertoptagelser</h2>
+            <h3>Koncertoptagelser</h3>
             <ol>
               <li><a href="https://musikkoret.dk/Koncerter/2026/Crucifixion/Lydfiler/01%20And%20they%20came%20to%20a%20place%20called%20Gethsemane.mp3" target="_blank">And they came to a place named "Gethsemane"</a></li>
               <li><a href="https://musikkoret.dk/Koncerter/2026/Crucifixion/Lydfiler/02%20The%20Agony.mp3" target="_blank">The Agony</a></li>
@@ -154,7 +156,7 @@
           </div>
 
           <div>
-            <h2>Medvirkende:</h2>
+            <h3>Medvirkende:</h3>
             <div class="medvirkende">
               <p><strong>Tenor:</strong></p>
               <p>David Danholdt</p>
@@ -170,7 +172,7 @@
       </div>
 
       <div class="årstal">
-        <div id="2025" class="tidslinje">
+        <div id="2025" class="tidslinje2">
           <a href="#2026">2026</a>
           <a href="#2025" class="aktiv">2025</a>
           <a href="#2024">2024</a>
@@ -178,18 +180,18 @@
           <a href="#2022">2022</a>
         </div>
 
-        <h1>2025</h1>
-        <h1>PASSIONSKONCERT I TAKSIGELSESKIRKEN</h1>
+        <h2>2025</h2>
+        <h2>PASSIONSKONCERT I TAKSIGELSESKIRKEN</h2>
         <p>Afholdt den 13. april (Palmesøndag) i Takisgelseskirken på Østerbro i København.</p>
-        <button>Koncertprogram</button>
+        <button class="koncert-knap">Koncertprogram</button>
         <img id="billede9" src="Images/senestekoncerter/billede9.png" alt="billede fra Taksigeleskirken" />
         <p>Koncerten blev dirigeret af Ole Reuss Schmidt, som også akkompagnerede koret på klaver. Endvidere spillede Ole Reuss Schmidt de seks Schüblerkoraler af Johan Sebastian Bach på kirkens orgel.</p>
 
-        <h1>2025</h1>
-        <h1>BAROKKONCERTER MED MUSIK AF HÄNDEL OG VIVALDI</h1>
+        <h2>2025</h2>
+        <h2>BAROKKONCERTER MED MUSIK AF HÄNDEL OG VIVALDI</h2>
         <p>Afholdt den 10. maj 2025 i Kastrup i København og 18. maj i Vangede kirke. med støtte fra Veluxfonden, Gangstedfonden, Knud Højgaards Fond og Aage og Johanne Louis-Hansens Fond</p>
-        <button>Koncertprogram</button>
-        <h2>De 4 kroninghymner</h2>
+        <button class="koncert-knap">Koncertprogram</button>
+        <h3>De 4 kroninghymner</h3>
         <p>Let thy hand be strengthened (HWV 259)</p>
         <div class="hymn">
           <ul>
@@ -232,8 +234,8 @@
         </p>
         <p>Ved koncerten opførtes G. F. Händels fire kroningshymner og Antonio Vivaldis koncert i C-dur for to trompeter, strygere og continuo</p>
 
-        <h1>2025</h1>
-        <h1>FÆLLES KONCERT MED ÅLEM KYRKOKOR</h1>
+        <h2>2025</h2>
+        <h2>FÆLLES KONCERT MED ÅLEM KYRKOKOR</h2>
         <p>Afholdt den 6. september 2025 i Korsvejskirken i Kastrup, København.</p>
         <section class="sektion3">
           <div>
@@ -246,12 +248,12 @@
           </div>
         </section>
 
-        <h1>2025</h1>
-        <h1>MEDVIRKEN VED BETHESDAS BASAR</h1>
+        <h2>2025</h2>
+        <h2>MEDVIRKEN VED BETHESDAS BASAR</h2>
         <p>Afholdt den 1. november kl. 14, ved Bethesdas basar.</p>
         <section class="sektion4">
           <div>
-            <h2>Koret sang:</h2>
+            <h3>Koret sang:</h3>
             <ul>
               <li>I Danmark er jeg født</li>
               <li>Underlige aftenlufte</li>
@@ -267,14 +269,14 @@
           </div>
         </section>
 
-        <h1>2025</h1>
-        <h1>ALLEHELGENSKONCERT I SCT. THOMAS KIRKE</h1>
+        <h2>2025</h2>
+        <h2>ALLEHELGENSKONCERT I SCT. THOMAS KIRKE</h2>
         <p>Afholdt søndag dem 9. november 2025 i Sankt Thomas kirke på Frederiksberg.</p>
         <p>Koncerten blev afholdt med støtte fra Frederiksberg Kommunes Musikudvalg og i samarbejde med Sankt Thomas kirkens organist Aeiji Choi.</p>
-        <button>Koncertprogram</button>
+        <button class="koncert-knap">Koncertprogram</button>
         <section class="sektion5">
           <div>
-            <h2>Medvirkende</h2>
+            <h3>Medvirkende</h3>
             <p><strong>Musikkoret København</strong></p>
             <div class="medvirkende">
               <p><strong>Dirigent:</strong></p>
@@ -294,37 +296,37 @@
           </div>
         </section>
 
-        <h1>2025</h1>
-        <h1>JULEKONCERT ORGELRECITAL I KOREVEJSKIRKEN</h1>
+        <h2>2025</h2>
+        <h2>JULEKONCERT ORGELRECITAL I KOREVEJSKIRKEN</h2>
         <p>Musikkoret afsluttede året 2025 med en julekoncert i Korsvejskirken. Koncerten afsluttede samtidig rækken af orgelrecitals i Korsvejskirken.</p>
-        <button>Koncertprogram</button>
+        <button class="koncert-knap">Koncertprogram</button>
         <p>Koncerten blev indledt med Siciliano-satsen fra Johan Sebastian Bachs fløjtesonate i Es-dur. Fløjte Lisa Ibenfeldt Schultz, Cembalo Ole Reuss Schmidt.</p>
         <p>Koret sang herefter et blandet juleprogram.</p>
         <p>Ole Reuss Schmidt spillede Johan Sebastian Bachs "Wachet auf, ruft uns die Stimme" for orgel.</p>
       </div>
 
       <div class="årstal">
-        <div id="2024" class="tidslinje">
+        <div id="2024" class="tidslinje2">
           <a href="#2026">2026</a>
           <a href="#2025">2025</a>
           <a href="#2024" class="aktiv">2024</a>
           <a href="#2023">2023</a>
           <a href="#2022">2022</a>
         </div>
-        <h1>2024</h1>
-        <h1>MEDVIRKEN I GENTOFTENATTEN</h1>
+        <h2>2024</h2>
+        <h2>MEDVIRKEN I GENTOFTENATTEN</h2>
         <p>Afholdt den 1. marts i Sankt Andreas kirke i Charlottenlund</p>
-        <button>Koncertprogram</button>
+        <button class="koncert-knap">Koncertprogram</button>
         <img id="billede14" src="Images/senestekoncerter/billede14.png" alt="gentoftenatten billede" />
         <p>Som et led i Gentoftenatten den 1. marts - kulturnat i Gentofte Kommune - holdt Musikkoret København en forårskoncert i Sankt Andreas kirke i Charlottenlund.</p>
         <p>Koncerten blev dirigeret af Ole Reuss Schmidt og akkompagneret af Solveig Tofft</p>
 
-        <h1>2024</h1>
-        <h1>KONCERT I ÅLEM KIRKE, SVERIGE</h1>
+        <h2>2024</h2>
+        <h2>KONCERT I ÅLEM KIRKE, SVERIGE</h2>
         <p>Afholdt den 1. & 2. Juni i Ålem kirke</p>
-        <button>Koncertprogram</button>
+        <button class="koncert-knap">Koncertprogram</button>
 
-        <h2>Medvirkende</h2>
+        <h3>Medvirkende</h3>
         <div class="medvirkende">
           <p><strong>De to kor dirigeret af:</strong></p>
           <p>Gunilla Hammarlund og Ole Reuss Schmidt</p>
@@ -338,13 +340,13 @@
         <img src="Images/senestekoncerter/billede15.png" alt="koncert i ålem kirke" />
         <p>Musikkoret København modtog en invitation fra Ålem Kyrkokör til at komme til Kalmar og Ålem og give en fælles koncert den 1. juni 2024 i Ålem kirke og til at medvirke ved en gudstjeneste i Ålem kirke den 2. juni.</p>
 
-        <h1>2024</h1>
-        <h1>KONCERT I SANKT THOMAS KIRKE</h1>
+        <h2>2024</h2>
+        <h2>KONCERT I SANKT THOMAS KIRKE</h2>
         <p>Afholdt den 24. November 2024 i Sankt Thomas kirke på Frederiksberg</p>
-        <button>Koncertprogram</button>
+        <button class="koncert-knap">Koncertprogram</button>
         <p>Frederiksberg Kommunes Musikudvalg bevilgede støtte til koncerten med henblik på honorering af en violinist og en cellist, som medvirkede sammen med koret.</p>
         <p>Sankt Thomaskirkens organist Aeji Choi spillede en orgelsymfoni af Julius Reupke mellem korets to indslag.</p>
-        <h2>Medvirkende</h2>
+        <h3>Medvirkende</h3>
         <div class="medvirkende">
           <p><strong>Dirigent:</strong></p>
           <p>Ole Reuss Schmidt.</p>
@@ -360,15 +362,15 @@
       </div>
 
       <div class="årstal">
-        <div id="2023" class="tidslinje">
+        <div id="2023" class="tidslinje2">
           <a href="#2026">2026</a>
           <a href="#2025">2025</a>
           <a href="#2024">2024</a>
           <a href="#2023" class="aktiv">2023</a>
           <a href="#2022">2022</a>
         </div>
-        <h1>2023</h1>
-        <h1>JULEKONCERT I KORSVEJENS KIRKE</h1>
+        <h2>2023</h2>
+        <h2>JULEKONCERT I KORSVEJENS KIRKE</h2>
         <section class="sektion6">
           <div>
             <p>Afholdt den 15. december 2023 i Korsvejskirken.</p>
@@ -380,8 +382,8 @@
           </div>
         </section>
 
-        <h1>2023</h1>
-        <h1>KONCERTREJSE TIL LOLLAND</h1>
+        <h2>2023</h2>
+        <h2>KONCERTREJSE TIL LOLLAND</h2>
         <p>Afholdt den 3. september 2023 i Bandholmd kirke. Koret holdt også en kort og stilfærdig koncert på Svanevig Hospice i Bandholm.</p>
         <p>
           Dagene før koncerten var temmelig dramatiske, da et lyn slog ned i Bandholm kirkes spir. Lynet ødelagde spiret og tillige kirkens elektriske installationer. Koncerten var nær blevet aflyst, hvis ikke det havde været muligt at låne et
@@ -391,8 +393,8 @@
         <p>Koret holdt også en kort og stilfærdig koncert på Svanevig Hospice i Bandholm.</p>
         <img src="Images/senestekoncerter/billede17.png" alt="koncertrejse i lolland" />
 
-        <h1>2023</h1>
-        <h1>KONCERT I KALUNDBORG KIRKE</h1>
+        <h2>2023</h2>
+        <h2>KONCERT I KALUNDBORG KIRKE</h2>
         <p>Afholdt søndag den 23. april 2023 i Kalundborg kirke.</p>
         <section class="sektion7">
           <div>
@@ -403,8 +405,8 @@
           </div>
         </section>
 
-        <h1>2023</h1>
-        <h1>FLYTNING TIL HOSPITALSKIRKEN</h1>
+        <h2>2023</h2>
+        <h2>FLYTNING TIL HOSPITALSKIRKEN</h2>
         <p>Afholdt søndag den 17. januar 2023 i Hospitaltskirken på Frederiksberg.</p>
         <section class="sektion8">
           <div>
@@ -421,15 +423,15 @@
       </div>
 
       <div class="årstal">
-        <div id="2022" class="tidslinje">
+        <div id="2022" class="tidslinje2">
           <a href="#2026">2026</a>
           <a href="#2025">2025</a>
           <a href="#2024">2024</a>
           <a href="#2023">2023</a>
           <a href="#2022" class="aktiv">2022</a>
         </div>
-        <h1>2022</h1>
-        <h1>KONCERTREJSE TIL BORNHOLM</h1>
+        <h2>2022</h2>
+        <h2>KONCERTREJSE TIL BORNHOLM</h2>
         <p>Afholdt den 9. & 10. september 2022 i henholdvis Allinge kirke og Rosenkranskirken i Aakirkeby.</p>
         <section class="sektion9">
           <div>
@@ -444,17 +446,17 @@
           </div>
         </section>
 
-        <h1>2022</h1>
-        <h1>KONCERT I SKOVLUNDE KIRKE</h1>
+        <h2>2022</h2>
+        <h2>KONCERT I SKOVLUNDE KIRKE</h2>
         <p>Afholdt den 6. december 2022 i Skovlunde kirke.</p>
-        <button id="sidsteknap">Koncertprogram</button>
+        <button class="koncert-knap">Koncertprogram</button>
       </div>
     </main>
 
     <footer class="site-footer">
       <div class="footer-top">
         <h3>Musikkoret København</h3>
-        <p>sang, musik &amp; fællesskab</p>
+        <p>Sang, musik &amp; fællesskab</p>
       </div>
 
       <div class="footer-kolonner">
@@ -485,9 +487,9 @@
       <img class="footer-logo" src="Images/fælles/Logo-ikon.svg" alt="" />
 
       <div class="footer-bund">
-        <a href="#">Privatlivspolitik</a>
+        <a href="https://musikkoret.dk/Privatlivspolitik/Privatlivspolitik%20-%202025.pdf">Privatlivspolitik</a>
         <p>© 2022 Musikkoret København</p>
-        <a href="#">Vedtægter</a>
+        <a href="https://musikkoret.dk/Generalforsamlinger/Vedt%C3%A6gter%20for%20Musikkoret%20K%C3%B8benhavn%204.marts%202025.pdf">Vedtægter</a>
       </div>
     </footer>
     <script src="script.js"></script>
