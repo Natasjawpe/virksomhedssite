@@ -110,6 +110,10 @@ header {
   display: block;
 }
 
+header .logo img {
+  margin: 0;
+}
+
 .menu-button {
   display: flex;
   flex-direction: column;
@@ -186,6 +190,13 @@ nav {
 /* Viser krydset når menuen åbnes */
 nav:has(.nav-menu.active) .close-menu {
   display: block;
+}
+
+/* BODY */
+body {
+  background-color: var(--color-background);
+  margin: 0;
+  line-height: 1.5;
 }
 
 /* FOOTER */
@@ -295,7 +306,7 @@ nav:has(.nav-menu.active) .close-menu {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  width: 95%;
+  width: 100%;
   margin: var(--space-2) auto;
   border: 1px solid var(--color-purple);
   border-radius: 12px;
@@ -387,7 +398,7 @@ a:hover {
 }
 
 /* Knapper - der er kun koncertprogram*/
-button {
+.koncert-knap {
   color: var(--color-background);
   background-color: var(--color-purple);
   padding: 12px 36px;
@@ -427,15 +438,18 @@ button {
   color: var(--color-background);
 }
 
-/* CSS på hele hjemmesiden*/
-.årstal {
-  margin-top: 100px;
+/* Koncert-knapper*/
+.koncert-knap {
+  margin-top: var(--space-1);
+  margin-bottom: var(--space-1);
 }
 
-.medvirkende p {
-  margin: 1px;
-  margin-left: 15px;
+.koncert-knap:hover {
+  background-color: var(--color-hover);
+  transform: scale(1.03);
 }
+
+/* CSS på hele hjemmesiden*/
 
 /*Desktop version og eventuelle ændringer*/
 @media (min-width: 769px) {
@@ -446,9 +460,11 @@ button {
     border: solid var(--color-purple);
     border-radius: 10px;
   }
-  button {
+  .button {
     font-size: var(--font-h2);
+    font-family: "Cormorant Garamond", serif;
   }
+
   /* 2026 Efterårskoncert i sct thomas kirke*/
   .sektion1 {
     display: grid;

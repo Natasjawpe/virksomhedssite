@@ -187,6 +187,13 @@ nav:has(.nav-menu.active) .close-menu {
   display: block;
 }
 
+/* BODY */
+body {
+  background-color: var(--color-background);
+  margin: 0;
+  line-height: 1.5;
+}
+
 /* FOOTER */
 .site-footer {
   background-color: var(--color-purple);
@@ -288,13 +295,23 @@ nav:has(.nav-menu.active) .close-menu {
   }
 }
 
-button {
+.button {
+  color: var(--color-background);
+  background-color: var(--color-purple);
+  padding: 12px 36px;
+  border-radius: 30px;
+  border: none;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: var(--font-h2);
+  font-family: "Cormorant Garamond", serif;
   font-size: var(--font-h2);
   font-family: "Cormorant Garamond", serif;
 }
 
 @media (min-width: 769px) {
-  button {
+  .button {
     font-size: var(--font-h2);
   }
 }

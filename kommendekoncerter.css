@@ -186,6 +186,13 @@ nav:has(.nav-menu.active) .close-menu {
   display: block;
 }
 
+/* BODY */
+body {
+  background-color: var(--color-background);
+  margin: 0;
+  line-height: 1.5;
+}
+
 /* FOOTER */
 .site-footer {
   background-color: var(--color-purple);

@@ -80,12 +80,7 @@ h2 {
   color: var(--color-purple);
 }
 
-/* Hero-billede*/
-.herobillede {
-  width: 100%;
-  display: block;
-}
-
+/* Hero*/
 .hero {
   margin-left: calc(50% - 50vw); /* går ut till vänster kant */
   margin-right: calc(50% - 50vw); /* går ut till höger kant */
@@ -93,7 +88,8 @@ h2 {
 
 .hero img {
   width: 100%;
-  height: auto; /* höjd på mobil */
+  height: 250px;
+  object-fit: cover;
   display: block;
 }
 
@@ -190,6 +186,13 @@ nav:has(.nav-menu.active) .close-menu {
   display: block;
 }
 
+/* BODY */
+body {
+  background-color: var(--color-background);
+  margin: 0;
+  line-height: 1.5;
+}
+
 /* FOOTER */
 .site-footer {
   background-color: var(--color-purple);
@@ -263,8 +266,9 @@ nav:has(.nav-menu.active) .close-menu {
 /* Hero */
 @media (min-width: 769px) {
   .hero img {
-    height: 65vh; /* lite högre på desktop */
+    height: 540px;
   }
+
   /* Nav */
   /* Navigation på desktop */
   .menu-button,
@@ -373,10 +377,6 @@ nav:has(.nav-menu.active) .close-menu {
   text-decoration: underline;
 }
 
-.galleri-mappe summary:hover::marker {
-  color: var(--color-hover);
-}
-
 /* Billedgrid */
 .galleri-aar,
 .galleri-historie,
@@ -384,7 +384,7 @@ nav:has(.nav-menu.active) .close-menu {
 .galleri-ture {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: var(--space-05);
+  gap: var(--space-2);
 }
 
 /* Billedgrid - desktop  */
@@ -410,7 +410,7 @@ nav:has(.nav-menu.active) .close-menu {
 .galleri-aar figure,
 .galleri-historie figure,
 .galleri-koncerterogrejser figure,
-.galleri-tures {
+.galleri-ture figure {
   margin: 0;
 }
 
